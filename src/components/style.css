@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/*============ CONTAINER===========*/
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.header {
+  border-bottom: 1px solid #ddd;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+.hero-left {
+  max-width: 560px;
+  text-align: left;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.menu span {
+  margin: 0 14px;
+  cursor: pointer;
+}
+
+.btn {
+  background: black;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+}
+
+.hero {
+  padding: 100px 0;
+}
+.hero-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-desc {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #6b7280;
+
+  margin-top: 16px;
+  margin-bottom: 24px;
+
+  max-width: 520px;
+}
+
+.hero-location {
+  color: #6b7280;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.hero-status {
+  color: #16a34a;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.hero-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-right img {
+  width: 320px;
+  border-radius: 12px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
